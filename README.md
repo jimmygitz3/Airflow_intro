@@ -173,11 +173,11 @@ These results confirmed that Airflow successfully executed the Python function.
 The following screenshots provide evidence of successful execution.
 ### Screenshot 1: Successful DAG Execution
 
-![Successful DAG Execution](screenshots/dag_overview.png)
+![Successful DAG Execution](project-01-single-task-dag/screenshots/dag_overview.png)
 
 ### Screenshot 2: Task Execution Logs
 
-![Airflow Task Logs](screenshots/message_log.png)
+![Airflow Task Logs](project-01-single-task-dag/screenshots/message_log.png)
 
 ## 11. Challenges and Troubleshooting
 
