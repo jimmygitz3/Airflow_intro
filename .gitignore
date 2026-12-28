@@ -1,0 +1,93 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Airflow runtime files
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+*.log
+
+# Local databases
+*.sqlite
+*.sqlite3
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Airflow runtime files
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+*.log
+
+# Local databases
+*.sqlite
+*.sqlite3
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Airflow runtime files
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+*.log
+
+# Local databases
+*.sqlite
+*.sqlite3
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
